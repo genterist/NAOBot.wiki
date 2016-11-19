@@ -1,5 +1,6 @@
 #4.1 The Client 
 ![Dr. Keith Miller](https://coe.umsl.edu/CFFileServlet/_cf_image/_cfimg-6876379365259835600.JPG)
+
 Dr. Keith Miller is a member of UMSL's Department of Education. Dr. Miller has hundreds of papers, presentations, and invited talks that he has authored or co-authored. As the Orthwein Endowed Professor for Lifelong Learning in the Sciences, Dr. Miller is working with the Saint Louis Science Center and other community partners to inspire students from K to grey to becoming engaged with science, technology, engineering and math. 
 
 Dr. Miller hired us for this project to create demos and develop the NAO so that it is more useful in future demonstrations around the country as well as for his work with children at the St. Louis Science Center.
