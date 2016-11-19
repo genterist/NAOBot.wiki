@@ -1,0 +1,18 @@
+#4.1 The Client 
+Dr. Keith Miller is a member of UMSL's Department of Education. Dr. Miller has hundreds of papers, presentations, and invited talks that he has authored or co-authored. As the Orthwein Endowed Professor for Lifelong Learning in the Sciences, Dr. Miller is working with the Saint Louis Science Center and other community partners to inspire students from K to grey to becoming engaged with science, technology, engineering and math. 
+
+Dr. Miller hired us for this project to create demos and develop the NAO so that it is more useful in future demonstrations around the country as well as for his work with children at the St. Louis Science Center.
+
+#4.2 Project Name
+The project name we decided upon for this project is 'Hello NAO', a combination of our chosen team name 'Hello World' and 'NAO'. The combination of these two ideas creates a new meaning - creating the basic(hence Hello World) means to interact with the NAO itself through both actions and dialogue. 
+
+#4.3 Project Team
+Tam Nguyen - Project Manager - Tam is responsible for time management, risk management, conflict management, as well as managing the version control via github.
+
+James McCune - Solution architect(Robot Movements) - in charge of robot movements including creating design solutions for robot movements, make any final decisions on the robot movement ideas and issues, and was also in charge of teaching other members of the group any knowledge necessary to develop robot movements or other physical actions.
+
+Patrick Baker - Solution Architect(Smart Capabilities) - research and design solutions for robot smart capabilities(including dialog and voice recognition), in charge of making any final decisions with regards to dialog or any other 'smart capabilities', as well as mentoring any other group members on the development of any smart capability related tasks where necessary.
+
+Nick Burose - Documentation Manager - Collect all necessary knowledge required to develop a cohesive and complete technical document for the project. Develop the knowledge base that was learned/discovered over the course of the project to allow for the development of supplementary material for Aldebaran Robotic's NAO documentation. 
+
+Further, each group member also was responsible for assisting in any other group member's field of development where needed(due to the time constraints of the project, this proved to be necessary to balance our time with other classes).
