@@ -42,7 +42,7 @@ Welcome to the NAOBot wiki!
 
 ## 6.2 Software
 
-## 6.3 Theorical Emotions
+## 6.3 Movements
 
 ## 6.4 Emotions, motions and movement
 
