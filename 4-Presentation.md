@@ -21,6 +21,7 @@ Further, each group member also was responsible for assisting in any other group
 
 #4.4 The NAO
 ![NAO](https://www.ald.softbankrobotics.com/sites/aldebaran/files/styles/638x314/public/nao_who_is_nao_0.png?itok=X25H1nB6)
+
 The NAO is currently in it's 5th generation of iteration, and about 9000 units have been sold for use worldwide. At 57 inches in height, the NAO was developed to be an "endearing, interactive, and personalizable companion" according to [Aldebaran Robotic's website](https://www.ald.softbankrobotics.com/en/cool-robots/nao). 
 
 Some key features of the NAO robot include:
