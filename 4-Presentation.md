@@ -18,3 +18,15 @@ Patrick Baker - Solution Architect(Smart Capabilities) - research and design sol
 Nick Burose - Documentation Manager - Collect all necessary knowledge required to develop a cohesive and complete technical document for the project. Develop the knowledge base that was learned/discovered over the course of the project to allow for the development of supplementary material for Aldebaran Robotic's NAO documentation. 
 
 Further, each group member also was responsible for assisting in any other group member's field of development where needed(due to the time constraints of the project, this proved to be necessary to balance our time with other classes).
+
+#4.4 The NAO
+![NAO](https://www.ald.softbankrobotics.com/sites/aldebaran/files/styles/638x314/public/nao_who_is_nao_0.png?itok=X25H1nB6)
+The NAO is currently in it's 5th generation of iteration, and about 9000 units have been sold for use worldwide. At 57 inches in height, the NAO was developed to be an "endearing, interactive, and personalizable companion" according to [Aldebaran Robotic's website](https://www.ald.softbankrobotics.com/en/cool-robots/nao). 
+
+Some key features of the NAO robot include:
+* NAO boasts 25 degrees of movement and an intertial unit to stabilize it's balance / detect whether it has fallen or not.
+* Multiple sensors on it's chassis that allows it to perceive it's environment.
+* 4 different microphones and loudspeakers allow it to interact with humans by both listening and speaking naturally
+* Two high definition cameras that allow it to recognize shapes and objects in it's environment
+* Multiple connection options including Ethernet connection and WIFI.
+* Tons of personalizable and customizable options.
