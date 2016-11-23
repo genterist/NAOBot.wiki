@@ -5,11 +5,14 @@ Team "HelloWord" decided to pursue a modern approach to project management while
 From the start, we agreed that online collaborations will be the key in the success of this project development because on top of different class schedules, half of our team members have full time day job that they have to attend to. We spent our first week doing research on collaborating options and found out that while there are many good tools, they are not integrated with each other. We finally found our solution - bitrix24.com - which is a fully integrated project development environment.
 ![Bitrix24 - features](https://i.imgsafe.org/5dc2edc17d.png)
 
-## 5.2 Global Schedule
+At first, Bitrix24 provided numerous options to ensure good communications between team members. The feature we use most is bulletin board announcements. Besides that, there are chat, video conference, telephony, mails, ...
 
+## 5.2 Global Schedule
+![GlobalScgedule](https://i.imgsafe.org/5e5ffa9da0.png)
 ## 5.3 Strategy
 
 ## 5.4 History
+<pending reports from all members here>
 
 ## 5.5 Issues
 
