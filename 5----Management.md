@@ -30,9 +30,17 @@ Finally, Bitrix24 is completely free for small team and we highly recommend this
    + Provide project presentation to client and class mates
 
 ## 5.3 Strategy
+### Flexible collaboration schedules
+Due to the fact that team members have different work and study schedules, our team focused first on flexibility when it comes to project collaboration. We relied firstly on online collaboration tools like Bitrix24 and Github then we had regular meetings, occasional long-hour group work on top of it. The idea is to use the best way for a specific moment. For example, when we were in the mid-term exam weeks, communications were relaxed and mostly online. On winter break week, we organized several get-together work sessions since all the members had more free time.
+
+### Member oriented 
+First, members in the team had the opportunity to volunteer for the work they want to do. For example, they can work on the robot's physical movements or on the robot's intelligent capabilities. Secondly, task managements are transparent with options for member to automatically track time spent on each task, to set up reminders, and to notify other members when the task is done or when help is needed 
+
+### Re-usable content oriented
+We decided to focus more on discovering and using pre-made libraries and APIs as much as possible because one of the great benefit of choosing the Alderbaran's NAO robot is the robust communities around it. Some of the APIs were built by big names on multi-billion dollar infrastructure such as the IBM's Watson cloud services.
 
 ## 5.4 History
-<pending reports from all members here>
+*pending reports from all members here. To be completed by the last week of project development
 
 ## 5.5 Issues
 
