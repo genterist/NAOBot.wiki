@@ -8,7 +8,8 @@ From the start, we agreed that online collaborations will be the key in the succ
 At first, Bitrix24 provided numerous options to ensure good communications between team members. The feature we use most is bulletin board announcements. Besides that, there are chat, video conference, telephony, mails, ...
 
 ## 5.2 Global Schedule
-![GlobalScgedule](https://i.imgsafe.org/5e5ffa9da0.png)
+[![GlobalScgedule](https://i.imgsafe.org/5e5ffa9da0.png)](https://i.imgsafe.org/5e5ffa9da0.png)
+
 ## 5.3 Strategy
 
 ## 5.4 History
