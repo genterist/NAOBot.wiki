@@ -42,8 +42,18 @@ We decided to focus more on discovering and using pre-made libraries and APIs as
 ## 5.4 History
 *pending reports from all members here. To be completed by the last week of project development
 
-## 5.5 Issues
+## 5.5 Issues and Solutions
+### Human resource issues
+One of the greatest challenge in our project development was the human resource issues where capable members had to attend more time on urgent family issues or severe personal health issues. We compensated that by coming up with powerful project management tools and an extremely flexible collaboration schedule.
 
-## 5.6 Solutions
+### Getting good focus
+NAO is a powerful robot with huge potentials such as playing soccer on its own, physical diagnosis of basic symptoms by using its visual recognition, etc. Our team were having issues with finding which way to focus our efforts on. Finally, we had to come to the realization that with the short amount of development time provided to us (less than a semester), the best we could do is to achieve a small initial goal and try our best to document the process so later groups can continue our work.
 
-## 5.7 Risks
+### Getting over the learning curves
+The main programming language for NAO is Python and most of our group members are not familiar with Python. Some web services that we integrated with NAO also require extra knowledge on the platform and other programming languages. Most significantly, programming in Choregraphe is flow based giving whoever new to it at least two biggest challenges. First, the flows and boxes get really hard to work with when your program is complicated. Second, it takes time to know all the features of the boxes, inputs and outputs. For example, how to associate the box's inner codes with a specific input/output; how to start/stop flows and so on.
+Our team got over this challenge by carefully studying the project examples/tutorials that we found online. We tried our findings on the actual robot (we took one home).
+
+## 5.7 Risk management
+The biggest risk in this project is to get decent things done on time. For such reason, we heavily focused on the first iteration (we only have two iterations) and tried our best to achieve the most technical/development tasks right from the first iteration and leave the second iteration with mostly documentation tasks and quality assurance. In addition, we also identified members' responsibilities very early in the project development and with the help of a powerful project management tool, we can eliminate ownership issues.
+
+For more information on project risk management, we highly recommend [10 Golden Rules for Project Risk Management](https://www.projectsmart.co.uk/10-golden-rules-of-project-risk-management.php)
