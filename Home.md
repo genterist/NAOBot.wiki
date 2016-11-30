@@ -70,9 +70,17 @@ Carrying case - Because the NAO is a very expensive piece of hardware, the carry
 ## 6.2 Official Software
 <describe softwares needed to effectively program NAO>
 ## 6.3 Movements
-<describe movements - what has been done, what needed to use, etc>
+Aldebaran provides several ways for movements to be made, including c++, python, and a feature in Choregraphe called Timeline. Timeline is a good place to start, as it provides everything graphically. More advanced features and processing can be implemented in code.
+
+One of the main goals of this project was to extend a library of pre-built moves. This was accomplished, mostly, by integrating 2 other libraries provided by [F.U.N. Lab](http://funlab.nd.edu/) and [Boyault Matthieu](http://hackerspace.cs.rutgers.edu/library/NAO/boyault.matthieu.free.fr/index.html) with moves from a current library. F.U.N. Lab has excellent documentation and information about there team at the link.
+
+For more information about our documentations on robot's movements, please visit [https://github.com/genterist/NAOBot/wiki/6.3-Movements](https://github.com/genterist/NAOBot/wiki/6.3-Movements)
+
 ## 6.4 NAO Intelligent Chat
-<describe movements - what has been done, what needed to use, etc>
+We use Python's Speech recognition module to parse recorded human's voice into text. We send the text to a chat bot web service. Answer string from the chat bot will be received and deliver to the user via Alderbaran's buit-in text-2-speech engine.Please click the image below to get to a more detailed documentation of this feature.
+[![screenshot](https://i.imgsafe.org/ef4a688564.png)](![screenshot](https://i.imgsafe.org/ef4a688564.png))
+
+
 ## 6.5 Other Advanced Capabilities
 <describe other advanced programs developed for NAO>
 ## 6.6 Tools
