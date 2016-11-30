@@ -35,6 +35,9 @@ The our robot - the NAO robot - is currently in it's 5th generation of iteration
 # 5. Management
 Team "HelloWord" decided to pursue a modern approach to project management while staying close to the traditional model of using iterations, developing user stories, task-based and test-based developments and so on. In this section, we will describe in details what we had done to employ the new method, what are the successes and challenges in implementing it.
 
+Our team research statistics
+[![Research stats](https://i.imgsafe.org/f2f7d1c1f8.png)](https://i.imgsafe.org/f2f7d1c1f8.png)
+
 We use Bitrix24.com for our project management.
 ![Bitrix24 - features](https://i.imgsafe.org/5dc2edc17d.png)
 
@@ -55,16 +58,15 @@ We did face several hard issues:
 [[ READ MORE ](https://github.com/genterist/NAOBot/wiki/5----Management) ]
 
 # 6. Research and development
-
 ## 6.1 Equipments
 <describe equipments needed to effectively program NAO>
-## 6.2 Software
+## 6.2 Official Software
 <describe softwares needed to effectively program NAO>
 ## 6.3 Movements
 <describe movements - what has been done, what needed to use, etc>
 ## 6.4 NAO Intelligent Chat
 <describe movements - what has been done, what needed to use, etc>
-## 6.5 Advanced programs
+## 6.5 Other Advanced Capabilities
 <describe other advanced programs developed for NAO>
 ## 6.6 Tools
 <finished>
