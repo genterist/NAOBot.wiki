@@ -37,6 +37,36 @@
 
   * Generic Movements
 
+    * _**Generic Motion**_  -- Robot does a generic movement involving movement of both arms. Bends both arms and moves them to mid waste.
+
+    * _**Generic Motion 1**_  -- Robot does a generic movement involving movement of both arms and head moves right to left then back to center.
+
+    * _**Generic Motion 2**_  -- Generic motion involving both arms. Simulates 'I Don't Know'.
+
+    * _**Generic Motion 3**_  -- Robot does a generic movement involving movement of both arms and slight movement of the head to the right and then down then back to center. 
+
+    * _**Generic Motion 4**_  -- Robot does a generic movement involving movement of both arms, left arm turns slightly out and upwards, head moves slightly to the left. 
+
+    * _**Generic Motion 5**_  -- Robot does a generic movement involving movement of both arms, right arm moves out to the right then back to center, movement of the head to the left and then back to center.
+
+    * _**Generic Motion 6**_  -- Robot bends slightly and brings the left arm up slightly at the elbow. Right hand moves a little to the left. 
+
+    * _**Generic Motion 7**_  -- Robot does a generic movement involving movement of both arms, head moves slightly left and then down then returns to center. 
+
+    * _**Generic Motion 8**_  -- Robot does a generic movement involving movement of both arms upward, right arm moves higher that the left.
+
+    * _**Generic Motion 9**_  -- Robot moves hands slightly upwards and head slightly down and to the left.
+
+    * _**Generic Motion 10**_  -- Robot bends at the knees and places right hand on hip.
+
+    * _**Generic Motion 11**_  -- Robot moves head down to the right then back up and moves right arm forward.
+
+    * _**Generic Motion 12**_  -- Robot moves head to the left and extends left arm to the left.
+
+    * _**Generic Motion 13**_  -- Robot moves head down and to the right and moves both arms to the center.
+
+    * _**Generic Motion 14**_  -- Robot moves arms similar to Generic Movement 2 but lower.
+
   * Movements With Sound
 
     * Words of Encouragement
