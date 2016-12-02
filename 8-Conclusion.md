@@ -12,8 +12,15 @@ We feel like our package and demonstrations will provide an enhanced and meaning
 
 
 #Advice from team Hello World!
-we have some advice (placeholder)
+Become as familiar as you can with Aldebaran's documentation and tutorials. The information they provide details how to get started in choregraphe as well as how to use other software packages to help with coding the robot.Robot Phil has a youtube channel with concise videos for walking through the steps. There is not much documentation on how to actually change parameters and settings within each action box. Experiment as much as you can to see interesting results.
 
 #Future Applications
-You could do this later (placeholder)
+We explored but did not implement facial recognition capabilities. It would be interesting to see the potential that online facial recognition API's could provide to the NAO robot's built in functionality.  
+
+We thought about implementing object recognition and navigation but did not have the time. It would be a great project to figure out how to make the robot navigate through a crude obstacle course designed by those interacting with it.
+
+We were able to incorporate a cloud based speech to text interpreter to enhance the NAO's speech recognition and dialog capabilities. It would be interesting to see this expanded upon. What other cloud based opportunities exist for this robot?
+
+On the topic of speech, mixing speech and motions is an integral part of natural, human-like conversation. Expanding on this idea, there are many languages included on the NAO robot's internal system but American Sign Language is not included. Developing a range of motions that are not too dexterously technical or digitally sensitive would be a great addition to the NAO collection of capabilities.
+
  
