@@ -6,6 +6,44 @@
 
   * ## **Body Movements**
 
+    * **_Raise The Roof_**  --  Robot raises the roof.
+
+    * **_Both Hands on Hips_**  --  Robot puts both hands on hips.
+
+    * **_One Hand on Hip, Other Points_**  --  Robot puts one hand on its hip, and points with the other.
+
+    * **_Hang Head_**  --  Robot hangs its head.
+
+    * **_One Hand on Hip_**  --  Robot puts its hand on its hip.
+
+    * **_Clap_**  --  Robot claps.
+
+    * **_Head Scratch_**  --  Robot scratches its head.
+
+    * **_Head Nod_**  --  Robot nods its head.
+
+    * **_Wave and Look_**  --  Robot waves and looks away.
+
+    * **_Shake Head_**  --  Robot shakes its head.
+
+    * **_Lift Up Right Leg_**  --  Robot lifts right leg and maintains pose. This move does not incorporate END POSE. 
+
+    * **_Open Right Hand_**  --  NAO opens up his right hand
+
+    * **_Lift Up Left Arm_**  --  NAO lift up his left arm
+
+    * **_Lift Up Right Arm_**  --  NAO lift up his left arm
+
+    * **_Open Up Left Hand_**  --  NAO opens up his left hand
+
+    * **_Arms Wide Open_**  --  NAO opens arms wide. 
+
+    * **_Bend Knees_**  --  NAO bend his knees downwards
+
+    * **_Swing Head_**  --  NAO turns his head to the right and the left and back to center.
+
+    * **_Raise The Roof_**  --
+
   * ## **Diagnostic Movements**
 
     * **_Head Diagnostic_**  --  Robot moves head through range of motions to make sure everything is working correctly.
