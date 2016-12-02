@@ -186,7 +186,43 @@
 
   * ##  Special Animations
 
+    * **_Pushups_**  --  Robot says 'Watch me do some pushups' and does a pushup.
 
+    * **_Warming Up_**  --
+
+    * **_Exercise_**  --  Robot performs 'dead lift' workout.
+
+    * **_Go Irish!_**  --  Robot does Go Irish animation.
+
+    * **_Arm Dance_**  --  Robot does an Arm Dance
+
+    * **_Do Workout_**  --  Robot says 'I'd like to workout' and does a workout.
+
+    * **_Do Sprinkler_**  --  Robot does the 'Sprinkler'
+
+    * **_Do the Robot_**  --  Robot does The Robot
+
+    * **_Rock On_**  --
+
+    * **_Thriller Dance_**  --  Robot does Thriller dance.
+
+    * **_Air Guitar_**  --  Robot does 'Air Guitar' performance.
+
+    * **_Do Macarena_**  --  Do a macarena dance
+
+    * **_Disco!_**  --  Do a disco dance!
+
+    * **_Sing With Me_**  --   
+
+    * **_Birthday Dance_**  --  Robot performs a birthday dance.
+
+    * **_Blow Kiss_**  --  Robot blows kisses.
+
+    * **_Bow_**  --  Robots bows.
+
+    * **_Getting Tired_**  --  Robot shows he is getting tired.
+
+    * **_Raise Your Hand_**  --  Robot says, "Raise your hand to ask a question." NAO then raises his left hand while simultaneously saying, "Like this," demonstrating how to ask a question.
 
 * # **Speech**
 
