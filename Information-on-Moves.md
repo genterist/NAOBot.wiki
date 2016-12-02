@@ -3,39 +3,47 @@
 ***
 
 
-* Speech Only
+* # **Speech**
 
-  * Intelligent Speech
+  * ## Intelligent Speech
 
-    * Intelligent Chat With Chatbot  -- 
+    * **_Intelligent Chat_**  -- Robot performs intelligent interactive chat.
 
-  * Preset Speech
+  * ##  Preset Speech
   
     * Hello  -- Robot says "Hello".
 
-* Movements
+* # **Movements**
 
-  * Body Movements
+  * ## **Body Movements**
 
-  * Diagnostic Movements
+  * ## **Diagnostic Movements**
 
-  * Emotions
+    * **_Head Diagnostic_**  --  Robot moves head through range of motions to make sure everything is working correctly.
 
-    * Anger  -- 
+    * **_Left Arm Diagnostic_**  --  Robot demonstrates range of arm movements with Left Arm to make sure robot is working correctly.
 
-    * Disappointment  --  
+    * **_Right Arm Diagnostic_**  --  Demonstrates range of arm movements with Right Arm to make sure robot is working.
 
-    * Happy  --
+  * ## **Emotions**
 
-    * Really Happy  --
+    * **_Anger_**  -- Robot shows anger. Authoritative body manner.
 
-    * Shocked  --
+    * **_Disappointment_**  --  Robot hangs head in disappointment.
 
-    * Surprised  --
+    * **_Happy/Victorious_**  --  Robot demonstrates being happy or accomplished. Puts arms in air like a winner
 
-  * End Pose
+    * **_Really Happy_**  --  Robot shows he is really happy. Thrusts arms into the arm and waves them about.
 
-  * Generic Movements
+    * **_Horrific Shock_**  --  Robot demonstrates being emotionally 'shocked'. Cowers behind its hands.
+
+    * **_Surprised_**  --  Robot raises its hands in a surprised manner.
+
+  * ## **End Pose**
+
+    * **_End Pose_**  --  Can be added to end of all sequences. Standing init position.
+
+  * ## **Generic Movements**
 
     * _**Generic Motion**_  -- Robot does a generic movement involving movement of both arms. Bends both arms and moves them to mid waste.
 
@@ -67,13 +75,37 @@
 
     * _**Generic Motion 14**_  -- Robot moves arms similar to Generic Movement 2 but lower.
 
-  * Movements With Sound
+  * ## Movements With Sound
 
-    * Words of Encouragement
+    * ### Words of Encouragement
 
-    * American Sign Language (ASL)
+      * **_You Rock Dude_**  --  Motion is the same as "Rock On." Robot says, "You rock, dude," with a siren.
 
-    * Redirect
+      * **_High Five, Down Low, Too Slow_**  --  Robot says, "Way to go! Up high," moving left arm straight up. NAO then says, "Down low," while moving arm straight down. Finally, NAO says, "Too slow," and pulls arm away.
+
+      * **_Cheer! "Great Job!"_**  --  Motion is the same as "Rock On." Robot says, "You rock, dude," with a siren.
+
+      * **_Pound It_**  --  Robot says, "Pound it," while bending legs and holding left arm straight out with fist closed.
+
+      * **_Nod Head, You're Right_**  --  Robot says, "Yes, you're right," while nodding head and looking to the right.
+
+      * **_Keep Going_**  --  Robot says, "Keep going. You're doing good," while moving left arm in a circular motion.
+
+      * **_Rock On_**  --  Robot says, "Rock on," while raising right arm straight up with slight bend at elbow and closed fist.
+
+      * **_You're the Man_** --  Robot points with right hand, swings his left arm around and points with his left arm, and says, "You are the man," with a siren.
+
+      * **_Clapping, Awesome Job_**  --  Robot says "awesome job" while clapping.
+
+    * ### American Sign Language (ASL)
+
+      * **_Dad's Name_**  --  Robot says "What is your dad's name?" and uses the American Sign Language for the word "dad."
+
+      * **_House #_**  --  Robot says "What is your house number?" and uses the American Sign Language for the word "house number."
+
+      * **_Mom's Name_**  --  Robot says "What is your mom's name?" and mimics the American Sign Language for the word "mom."
+
+    * ###  Redirect
 
       * **_Bends At Knees, Motion 'Slow Down'_**  -- Robot bends knees and raises both arms palms up while saying, "Slow down."
 
@@ -93,7 +125,7 @@
 
       * **_Let's Try Again_**  -- That's not right. Let's do it again.
 
-    * Greetings
+    * ### Greetings
 
       * _**Explain Rules**_  -- Robot gives a description of some set robot rules. The robot performs a series of hand gestures. See generic movements 1-3. The rules can be changed by editing the text box within this box. 
 
@@ -111,6 +143,18 @@
 
       * _**Goodbye, See You Next Time**_  -- Robot waves left arm and says "Goodbye, See you next time."
 
-    * Responses to Programmer Mistakes
+    * ###  Responses to Programmer Mistakes
 
-  * Special Animations
+      * **_Not Paying Attention_**  --  Robot shakes head side to side and says, "I'm sorry, I was not paying attention."
+
+      * **_Say That Again_** --  Robot turns head to the right, brings left hand to ear and says, "I'm sorry. Could you say that again please?"
+
+      * **_Shrugs, Bends Knees, Says "I don't know"_**  --  Robot shrugs his shoulders, bends at knees, and says, "I don't know."
+
+      * **_Shrugs, Says "Oops"_**  --  Robot shrugs shoulders and says, "Oops."
+
+      * **_Shrugs, Says "Sorry, Can't Do That"_**  --  Robot shrugs shoulders and says, "Sorry, I can't do that."
+
+      * **_Wipes Forehead, Says "I am so tired"_**  --  Robot shows that it is tired.
+
+  * ##  Special Animations
