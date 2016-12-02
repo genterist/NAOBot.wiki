@@ -2,17 +2,6 @@
 
 ***
 
-
-* # **Speech**
-
-  * ## Intelligent Speech
-
-    * **_Intelligent Chat_**  -- Robot performs intelligent interactive chat.
-
-  * ##  Preset Speech
-  
-    * Hello  -- Robot says "Hello".
-
 * # **Movements**
 
   * ## **Body Movements**
@@ -158,3 +147,51 @@
       * **_Wipes Forehead, Says "I am so tired"_**  --  Robot shows that it is tired.
 
   * ##  Special Animations
+
+
+
+* # **Speech**
+
+  * ## Intelligent Speech
+
+    * **_Intelligent Chat_**  -- Robot performs intelligent interactive chat.
+
+  * ##  Preset Speech
+  
+    * **_You Go Girl_**  -- Robot says 'You go girl'.
+
+    * **_You Did a Great Job_**  -- Robot gives encouragement by saying 'You did a great job'.
+  
+    * **_You Are the Man_**  -- Robot gives encouragement by saying 'You are the man'.
+
+    * **_Thanks For Asking_**  -- Robot says 'Thank you for asking'.
+
+    * **_What Is Up_**  -- Robot says 'What's Up'
+
+    * **_What Did You Do Today_**  -- Robot asks 'What did you do today?'.
+
+    * **_Hi_**  -- Robot says 'Hi'.
+
+    * **_Let's Try That Again_**  -- Robot says 'Let's try that again'.
+
+    * **_Whoa, That's Too Loud_**  -- Robot says 'Whoa, that's too loud'.
+
+    * **_Request Dance_**  -- Robot asks 'Would you like to see me do a dance?'
+
+    * **_Can't Hear You_**  -- Robot says 'Sorry, I can't hear you. Please repeat thatt.'
+
+    * **_Hey Dude_**  -- Robot says 'Hey dude.'
+
+    * **_Can You Hear Me?_**  -- Robot asks 'Can you hear me?'
+
+    * **_How Is It Going_**  -- Robot asks 'Hows it going?'
+
+    * **_Read The Card_**  -- Robot says 'Read this card.'
+
+    * **_How Are You_**  -- Robot asks 'How arr you?'
+
+    * **_I'm Great_**  -- Robot says 'I'm great. thanks'.
+
+    * **_I'm Fine_**  -- Robot says 'I'm fine. thaynks.'
+
+    * **_I'm Good_**  -- Robot says 'I'm gud. thaynks.'
