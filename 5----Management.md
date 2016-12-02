@@ -1,4 +1,4 @@
-Team "HelloWord" decided to pursue a modern approach to project management while staying close to the traditional model of using iterations, developing user stories, task-based and test-based developments and so on. In this section, we will describe in details what we had done to employ the new method, what are the successes and challenges in implementing it.
+Team "HelloWorld" decided to pursue a modern approach to project management while staying close to the traditional model of using iterations, developing user stories, task-based and test-based developments and so on. In this section, we will describe in details what we had done to employ the new method, what are the successes and challenges in implementing it.
 
 ## 5.1 Tools
 ![bitrix24.com](https://i.imgsafe.org/5dc2e068cb.png)
