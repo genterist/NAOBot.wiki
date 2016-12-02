@@ -37,4 +37,10 @@ Since the NAO robot and its accompanying choregraphe software has tons of built 
 One of the robot's current uses is to promote communication when interacting with children with autism. We thought that a priority in our project was to enhance the communication capabilities of the robot. We researched and installed a chat feature that is designed to work with python scripts. This chat feature takes over the dialog center from the NAO robot and uses a chatbot that has a wider range of communication. The robot is now able to carry on a much more meaningful and in depth conversation with those who interact with it.  
 
 #4.6 Other Applications
+We explored but did not implement facial recognition capabilities. It would be interesting to see the potential that online facial recognition API's could provide to the NAO robot's built in functionality.
 
+We thought about implementing object recognition and navigation but did not have the time. It would be a great project to figure out how to make the robot navigate through a crude obstacle course designed by those interacting with it. 
+
+We were able to incorporate a cloud based speech to text interpreter to enhance the NAO's speech recognition and dialog capabilities. It would be interesting to see this expanded upon. What kind of conversation would two robots have with each other? What other cloud based opportunities exist for this robot?
+
+On the topic of speech, mixing speech and motions is an integral part of natural, human-like conversation. Expanding on this idea, there are many languages included on the NAO robot's internal system but American Sign Language is not included. Developing a range of motions that are not too dexterously technical or digitally sensitive would be a great addition to the NAO collection of capabilities.
