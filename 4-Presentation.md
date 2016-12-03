@@ -33,7 +33,7 @@ Some key features of the NAO robot include:
 * Tons of personalizable and customizable options.
 
 #4.5 What We Did
-Since the NAO robot and its accompanying choregraphe software has tons of built in abilities, the challenge is combining them into something meaningful and finding a way to enrich and enhance the on board actions. The robot comes with the following click and drag box abilities:
+Since the NAO robot and its accompanying choregraphe software have tons of built in abilities, the challenge is combining them into something meaningful and finding a way to enrich and enhance the on board actions. The robot comes with the following click and drag box abilities:
   * playing music
   * moving limbs
   * dancing
