@@ -202,7 +202,7 @@
 
     * **_Do the Robot_**  --  Robot does The Robot
 
-    * **_Rock On_**  --
+    * **_Rock On_**  --  Robot says 'Rock On' and raises his fist.
 
     * **_Thriller Dance_**  --  Robot does Thriller dance.
 
@@ -212,13 +212,15 @@
 
     * **_Disco!_**  --  Do a disco dance!
 
-    * **_Sing With Me_**  --   
+    * **_Sing With Me_**  --  Robot says 'Sing with me' then does 'air guitar' performance. This box adds a say box to the standard Air Guitar box.
 
     * **_Birthday Dance_**  --  Robot performs a birthday dance.
 
     * **_Blow Kiss_**  --  Robot blows kisses.
 
     * **_Bow_**  --  Robots bows.
+
+    * **_Crazy Dance_**  --  Robot does a crazy dance!
 
     * **_Getting Tired_**  --  Robot shows he is getting tired.
 
