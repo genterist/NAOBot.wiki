@@ -33,7 +33,16 @@ Some key features of the NAO robot include:
 * Tons of personalizable and customizable options.
 
 #4.5 What We Did
-Since the NAO robot and its accompanying choregraphe software has tons of built in abilities, the challenge is combining them into something meaningful and finding a way to enrich and enhance the on board actions. We used on board actions to create interesting complex movements by combining them in a timeline of sequences. We combed through existing public libraries that other groups have published and we assimilated them into our project to create even more diverse and complex sequences of action.  
+Since the NAO robot and its accompanying choregraphe software has tons of built in abilities, the challenge is combining them into something meaningful and finding a way to enrich and enhance the on board actions. The robot comes with the following click and drag box abilities:
+  * playing music
+  * moving limbs
+  * dancing
+  * speech recognition
+  * autonomous life like abilities
+  * creating dialog
+  * recognizing faces and objects
+  * performing mathematical operations  
+We used on board actions to create interesting complex movements by combining them in a timeline of sequences. We combed through existing public libraries that other groups have published and we assimilated them into our project to create even more diverse and complex sequences of action.  
 One of the robot's current uses is to promote communication when interacting with children with autism. We thought that a priority in our project was to enhance the communication capabilities of the robot. We researched and installed a chat feature that is designed to work with python scripts. This chat feature takes over the dialog center from the NAO robot and uses a chatbot that has a wider range of communication. The robot is now able to carry on a much more meaningful and in depth conversation with those who interact with it.  
 
 #4.6 Other Applications
