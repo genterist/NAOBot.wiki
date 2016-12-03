@@ -53,7 +53,7 @@ NAO is a powerful robot with huge potentials such as playing soccer on its own, 
 The main programming language for NAO is Python and most of our group members are not familiar with Python. Some web services that we integrated with NAO also require extra knowledge on the platform and other programming languages. Most significantly, programming in Choregraphe is flow based giving whoever new to it at least two biggest challenges. First, the flows and boxes get really hard to work with when your program is complicated. Second, it takes time to know all the features of the boxes, inputs and outputs. For example, how to associate the box's inner codes with a specific input/output; how to start/stop flows and so on.
 Our team got over this challenge by carefully studying the project examples/tutorials that we found online. We tried our findings on the actual robot (we took one home).
 
-## 5.7 Risk management
+## 5.6 Risk management
 The biggest risk in this project is to get decent things done on time. For such reason, we heavily focused on the first iteration (we only have two iterations) and tried our best to achieve the most technical/development tasks right from the first iteration and leave the second iteration with mostly documentation tasks and quality assurance. In addition, we also identified members' responsibilities very early in the project development and with the help of a powerful project management tool, we can eliminate ownership issues.
 
 For more information on project risk management, we highly recommend [10 Golden Rules for Project Risk Management](https://www.projectsmart.co.uk/10-golden-rules-of-project-risk-management.php)
