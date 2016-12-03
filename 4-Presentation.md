@@ -9,6 +9,8 @@ Dr. Miller hired us for this project to create demos and develop the NAO so that
 The project name we decided upon for this project is 'Hello NAO', a combination of our chosen team name 'Hello World' and 'NAO'. The combination of these two ideas creates a new meaning - creating the basic(hence Hello World) means to interact with the NAO itself through both actions and dialogue. 
 
 #4.3 Project Team
+
+![Team HelloWorld!](https://i.imgsafe.org/20e343e5bb.jpg)
 Tam Nguyen - Project Manager - Tam is responsible for time management, risk management, conflict management, as well as managing the version control via github.
 
 James McCune - Solution architect(Robot Movements) - in charge of robot movements including creating design solutions for robot movements, make any final decisions on the robot movement ideas and issues, and was also in charge of teaching other members of the group any knowledge necessary to develop robot movements or other physical actions.
